@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <AkkaVersion>1.5.53</AkkaVersion>
     <AkkaHostingVersion>1.5.53</AkkaHostingVersion>
-    <AkkaManagementVersion>1.5.52</AkkaManagementVersion>
+    <AkkaManagementVersion>1.5.67</AkkaManagementVersion>
     <PetabridgeCmdVersion>1.4.5</PetabridgeCmdVersion>
     <AspireVersion>9.5.1</AspireVersion>
     <PlaywrightVersion>1.52.0</PlaywrightVersion>
